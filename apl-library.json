@@ -1,0 +1,20 @@
+{
+  "name": "merlin",
+  "package": "merlin-core",
+  "version": "1.0.0",
+  "title": "مكتبة merlin للغة APL",
+  "description": "مكتبة merlin للغة APL. كلمات عربية للغة APL تلف حزمة merlin.",
+  "entry": "merlin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "merlin-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "merlin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-merlin"
+}
